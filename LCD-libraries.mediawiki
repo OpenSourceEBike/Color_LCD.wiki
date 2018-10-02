@@ -1,0 +1,6 @@
+* UTFT: [http://www.rinkydinkelectronics.com/library.php?id=51]
+** Used by hurzhurz on firmware for TSDZ2 XH18LCD: [https://github.com/hurzhurz/xh18lcd/]
+* LitteVGL: [https://littlevgl.com/]
+* UGui: [https://github.com/achimdoebler/UGUI]
+
+
