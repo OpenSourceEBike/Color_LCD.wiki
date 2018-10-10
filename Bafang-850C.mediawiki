@@ -1,5 +1,13 @@
 __TOC__
 
+= How to open the LCD =
+
+# use something thin to force open the front cover, by making force on the sides of the case
+# remove the hard plastic layer that is on top of the LCD
+# remove the 2 little screws that fix the LCD and the board to the case
+
+= Board =
+
 Picture of the board:
 
 [[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_850C_board-01.jpg]]
