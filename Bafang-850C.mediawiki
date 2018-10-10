@@ -1,0 +1,32 @@
+__TOC__
+
+Picture of the board:
+
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_850C_board-01.jpg]]
+
+The backside of the board is glued to LCD. Seems the board has 2 layers.
+
+= Integrated ICs =
+
+== GDF32F103RET6 ==
+
+This is a 32 bits ARM Cortex M3 that should be very similar to STM32F103.
+
+GDF32F103RET6 main characteristics:
+* Maximum Speed Up to 108MHz
+* Flash Memory: 512K
+* RAM: 64K
+* Package: LQFP64
+
+= Flash and debug =
+
+The JTAG SWD pins are available on the board, on the pads as seen on next picture, with the following JTAG pins (from left to right): GND; NRST; SWCLK; SWDIO.
+
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_850C_board-JTAG.jpg]]
+
+= USB =
+
+Although the USB pins are connected to the board (unknown connections to the board), the USB pins of the GDF32F103RET6 are both connected to GND.<br>
+Was verified that the USB pins are not connected to UART TX/RX pins that goes to the motor controller.<br>
+<br>
+Can the USB pins connect so some UART port of microcontroller? maybe for a bootloader?
