@@ -14,6 +14,24 @@ Picture of the board:
 
 The backside of the board is glued to LCD. Seems the board has 2 layers.
 
+= Wiring =
+
+== Cable to motor controller ==
+
+{|
+| '''Bafang 850C wires''' || ''' motor controller wire function'''
+|-
+| brown wire || (P+) battery voltage
+|-
+| orange wire || Vin
+|-
+| black wire || GND ground
+|-
+| white wire || UART TX motor controller
+|-
+| green wire || UART RX motor controller
+|}
+
 = Integrated ICs =
 
 == GDF32F103RET6 ==
@@ -33,7 +51,19 @@ Resources:
 
 = Flash and debug =
 
-The JTAG SWD pins are available on the board, on the pads as seen on next picture, with the following JTAG pins (from left to right): GND; NRST; SWCLK; SWDIO.
+The JTAG SWD pins are available on the board, on the pads as seen on next picture, with the following JTAG pins:
+
+{|
+| '''Pad number'''<br>(from left to right) || ''' JTAG name '''
+|-
+| 1 || GND
+|-
+| 2 || NRST
+|-
+| 3 || SWCLK
+|-
+| 4 || SWDIO
+|}
 
 [[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_850C_board-JTAG.jpg]]
 
