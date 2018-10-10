@@ -26,6 +26,11 @@ GDF32F103RET6 main characteristics:
 * RAM: 64K
 * Package: LQFP64
 
+Resources:
+* [https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/GD32F103xx_Datasheet_Rev2.4.pdf GD32F103xx_Datasheet_Rev2.4.pdf]
+
+* [https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/GD32F10x_User_Manual_EN_V2.0.pdf GD32F10x_User_Manual_EN_V2.0.pdf]
+
 = Flash and debug =
 
 The JTAG SWD pins are available on the board, on the pads as seen on next picture, with the following JTAG pins (from left to right): GND; NRST; SWCLK; SWDIO.
