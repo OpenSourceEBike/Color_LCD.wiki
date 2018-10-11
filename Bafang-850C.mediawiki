@@ -35,7 +35,7 @@ The backside of the board is glued to LCD. Seems the board has 2 layers.
 |-
 | 8 || NC
 |-
-| 9 || PC6
+| 9 || PC6 (1 logic)
 |-
 | 10 || GND
 |-
@@ -83,17 +83,17 @@ The backside of the board is glued to LCD. Seems the board has 2 layers.
 |-
 | 32 || NC
 |-
-| 33 || PC7
+| 33 || PC7 (1 logic)
 |-
 | 34 || NC
 |-
-| 35 || PC3
+| 35 || PC3 (digital signal)
 |-
-| 36 || PC5
+| 36 || PC5 (digital signal)
 |-
 | 37 || GND
 |-
-| 38 || PC4
+| 38 || PC4 (digital signal)
 |-
 | 39 || NC
 |-
