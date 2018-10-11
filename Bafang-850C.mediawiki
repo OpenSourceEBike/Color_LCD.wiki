@@ -89,11 +89,11 @@ The backside of the board is glued to LCD. Seems the board has 2 layers.
 |-
 | 35 || PC3
 |-
-| 36 || 
+| 36 || PC5
 |-
 | 37 || GND
 |-
-| 38 || 
+| 38 || PC4
 |-
 | 39 || NC
 |-
@@ -104,6 +104,13 @@ The backside of the board is glued to LCD. Seems the board has 2 layers.
 | 42 || 
 |-
 | 43 || NC
+|-
+| 44 || 
+|-
+| 45 || ??
+|-
+| 46 || 
+|-
 |}
 
 NOTE: When the LCD flat cable is unconnected, the microcontroller keeps driving the data lines with signals.
