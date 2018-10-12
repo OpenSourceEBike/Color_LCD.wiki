@@ -150,6 +150,19 @@ Resources:
 
 * [https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/GD32F10x_User_Manual_EN_V2.0.pdf GD32F10x_User_Manual_EN_V2.0.pdf]
 
+== XL7015 ==
+
+This is a DC-DC converter that converts the battery voltage to 5V.
+
+* When LCD is powered off, this IC is not running.
+* The Enable pin seems to be wired to ground with a resistor and not controlled by the microcontroller.
+
+== LD1117A ==
+
+U3, Marked as E17E, is a Low Dropout Positive Voltage Regulator that outputs 3.3V.
+
+* When LCD is powered off, this IC is not running.
+
 = Flash and debug =
 
 The JTAG SWD pins are available on the board, on the pads as seen on next picture, with the following JTAG pins:
