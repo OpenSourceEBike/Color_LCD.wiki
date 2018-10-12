@@ -157,6 +157,8 @@ This is a DC-DC converter that converts the battery voltage to 5V.
 * When LCD is powered off, this IC is not running.
 * The Enable pin seems to be wired to ground with a resistor and not controlled by the microcontroller.
 
+The battery voltage is available to XL7015 only when Q3 and Q2 are drive with a signal from GDF32F103RET6 pin PC1 (signal goes over D1).
+
 == LD1117A ==
 
 U3, marked as E17E, is a Low Dropout Positive Voltage Regulator that outputs 3.3V.
