@@ -145,6 +145,14 @@ GDF32F103RET6 main characteristics:
 * RAM: 64K
 * Package: LQFP64
 
+{|
+| '''Pin number''' || ''' Function '''
+|-
+| 20 (PA4) || ADC01_IN4, measure battery voltage. Battery voltage first goes over D5 and then R29 and R31 forms the voltage divider. R29 is connected in one side to GND.<br>
+<br>
+R31 = 200kohms; R29 = 10kohms. Vout = Vin * (R2 / (R2+R1)); Vout = Vin * 0,048.
+|}
+
 Resources:
 * [https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/GD32F103xx_Datasheet_Rev2.4.pdf GD32F103xx_Datasheet_Rev2.4.pdf]
 
