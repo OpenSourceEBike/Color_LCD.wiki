@@ -159,9 +159,15 @@ This is a DC-DC converter that converts the battery voltage to 5V.
 
 == LD1117A ==
 
-U3, Marked as E17E, is a Low Dropout Positive Voltage Regulator that outputs 3.3V.
+U3, marked as E17E, is a Low Dropout Positive Voltage Regulator that outputs 3.3V.
 
 * When LCD is powered off, this IC is not running.
+
+== AT24C16B ==
+
+U5, marked as ATMLH152 16B, is Two-wire Serial EEPROM of 2kbytes.
+
+* it is powered with 5V
 
 = Flash and debug =
 
