@@ -14,7 +14,9 @@ Picture of the board:
 
 The backside of the board is glued to LCD. Seems the board has 2 layers.
 
-== LCD flat connector wiring ==
+== LCD ==
+
+=== LCD flat connector wiring ===
 
 {|
 | ''' PCB connector pin ''' || ''' Connection to '''
@@ -114,6 +116,21 @@ The backside of the board is glued to LCD. Seems the board has 2 layers.
 |}
 
 NOTE: When the LCD flat cable is unconnected, the microcontroller keeps driving the data lines with signals.
+
+=== LCD signals ===
+
+Write strobe signal (PC5):<br>
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C-write_strobe_signal-01.bmp]]<br>
+
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C-write_strobe_signal-02.bmp.bmp]]<br>
+
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C-write_strobe_signal-03.bmp]]<br>
+
+Chip select signal (PC4):<br>
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C-chip_select_signal-01.bmp]]
+
+Comand data signal (PC3):<br>
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C-command_data_signal-01.bmp.bmp]]
 
 = Wiring =
 
