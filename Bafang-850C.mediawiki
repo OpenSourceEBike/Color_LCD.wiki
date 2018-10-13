@@ -21,201 +21,99 @@ The backside of the board is glued to LCD. Seems the board has 2 layers.
 {|
 | ''' PCB connector pin ''' || ''' Connection to '''
 |-
-| 1 || NC
-|-
-| 2 || NC
-|-
-| 3 || VDD_3V3
-|-
-| 4 || VDD_3V3
-|-
-| 5 || GND
-|-
-| 6 || VDD_3V3
-|-
-| 7 || NC
-|-
-| 8 || NC
-|-
-| 9 || PC6 (1 logic)
-|-
-| 10 || GND
-|-
-| 11 || NC
-|-
-| 12 || NC
-|-
-| 13 || NC
-|-
-| 14 || NC
-|-
-| 15 || PB1
-|-
-| 16 || PB0
-|-
-| 17 || PB3
-|-
-| 18 || PB2
-|-
-| 19 || PB5
-|-
-| 20 || PB4
-|-
-| 21 || PB7
-|-
-| 22 || PB6
-|-
-| 23 || PB9
-|-
-| 24 || PB8
-|-
-| 25 || PB11
-|-
-| 26 || PB10
-|-
-| 27 || PB13
-|-
-| 28 || PB14
-|-
-| 29 || PB15
-|-
-| 30 || NC
-|-
-| 31 || NC
-|-
-| 32 || NC
-|-
-| 33 || PC7 (1 logic)
-|-
-| 34 || NC
-|-
-| 35 || PC3 (digital signal)
-|-
-| 36 || PC5 (digital signal)
-|-
-| 37 || GND
-|-
-| 38 || PC4 (digital signal)
-|-
-| 39 || NC
-|-
-| 40 || 
-|-
-| 41 || NC
-|-
-| 42 || 
-|-
-| 43 || NC
-|-
-| 44 || 
-|-
-| 45 || ??
-|-
-| 46 || 
-|-
-|}
-
-NOTE: When the LCD flat cable is unconnected, the microcontroller keeps driving the data lines with signals.
-
-=== NEW LCD flat connector wiring ===
-
-{|
-| ''' PCB connector pin ''' || ''' Connection to '''
-|-
 | 1 || GND
 |-
 | 2 || 2V (turn on this voltage by 1 logic on PA14)
 |-
-| 3 || VDD_3V3
+| 3 || 2V (turn on this voltage by 1 logic on PA14)
 |-
 | 4 || 2V (turn on this voltage by 1 logic on PA14)
 |-
-| 5 || GND
+| 5 || 2V (turn on this voltage by 1 logic on PA14)
 |-
 | 6 || 2V (turn on this voltage by 1 logic on PA14)
 |-
-| 7 || NC
+| 7 || GND
 |-
-| 8 || NC
+| 8 || GND
 |-
-| 9 || PC6 (1 logic)
+| 9 || PC4 (chip select signal ??)
 |-
-| 10 || GND
+| 10 || PC3  (command/data signal ??)
 |-
-| 11 || NC
+| 11 || PC5 (write strobe signal ??)
 |-
-| 12 || NC
+| 12 || PC7 (always at 1 logic, starting as soon as system starts, even before LCD is turned on)
 |-
-| 13 || NC
+| 13 || NC (not connected)
 |-
 | 14 || NC
 |-
-| 15 || PB1
+| 15 || NC
 |-
-| 16 || PB0
+| 16 || PB15
 |-
-| 17 || PB3
+| 17 || PB14
 |-
-| 18 || PB2
+| 18 || PB13
 |-
-| 19 || PB5
+| 19 || PB12
 |-
-| 20 || PB4
+| 20 || PB10
 |-
-| 21 || PB7
+| 21 || PB9
 |-
-| 22 || PB6
+| 22 || PB8
 |-
-| 23 || PB9
+| 23 || PB7
 |-
-| 24 || PB8
+| 24 || PB6
 |-
-| 25 || PB11
+| 25 || PB5
 |-
-| 26 || PB10
+| 26 || PB4
 |-
-| 27 || PB13
+| 27 || PB3
 |-
-| 28 || PB14
+| 28 || PB2
 |-
-| 29 || PB15
+| 29 || PB1
 |-
-| 30 || NC
+| 30 || PB0
 |-
 | 31 || NC
 |-
 | 32 || NC
 |-
-| 33 || PC7 (1 logic)
+| 33 || NC
 |-
 | 34 || NC
 |-
-| 35 || PC3 (digital signal)
+| 35 || NC
 |-
-| 36 || PC5 (digital signal)
+| 36 || PC6 (always at 1 logic, starting as soon as system starts, even before LCD is turned on)
 |-
 | 37 || GND
 |-
-| 38 || PC4 (digital signal)
+| 38 || NC
 |-
 | 39 || NC
 |-
-| 40 || 
+| 40 || NC
 |-
-| 41 || NC
+| 41 || 3.3V
 |-
-| 42 || 
+| 42 || 3.3V
 |-
-| 43 || NC
+| 43 || 3.3V
 |-
-| 44 || 
+| 44 || NC
 |-
-| 45 || ??
-|-
-| 46 || 
+| 45 || NC
 |-
 |}
 
+NOTE: When the LCD flat cable is unconnected, the microcontroller keeps driving the data lines with signals.
 
 === LCD signals ===
 
@@ -229,7 +127,7 @@ Write strobe signal (PC5):<br>
 Chip select signal (PC4):<br>
 [[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C-chip_select_signal-01.bmp]]
 
-Comand data signal (PC3):<br>
+Command/data signal (PC3):<br>
 [[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C-command_data_signal-01.bmp.bmp]]
 
 = Wiring =
