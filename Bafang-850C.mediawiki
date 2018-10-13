@@ -117,6 +117,106 @@ The backside of the board is glued to LCD. Seems the board has 2 layers.
 
 NOTE: When the LCD flat cable is unconnected, the microcontroller keeps driving the data lines with signals.
 
+=== NEW LCD flat connector wiring ===
+
+{|
+| ''' PCB connector pin ''' || ''' Connection to '''
+|-
+| 1 || GND
+|-
+| 2 || 2V (turn on this voltage by 1 logic on PA14)
+|-
+| 3 || VDD_3V3
+|-
+| 4 || 2V (turn on this voltage by 1 logic on PA14)
+|-
+| 5 || GND
+|-
+| 6 || 2V (turn on this voltage by 1 logic on PA14)
+|-
+| 7 || NC
+|-
+| 8 || NC
+|-
+| 9 || PC6 (1 logic)
+|-
+| 10 || GND
+|-
+| 11 || NC
+|-
+| 12 || NC
+|-
+| 13 || NC
+|-
+| 14 || NC
+|-
+| 15 || PB1
+|-
+| 16 || PB0
+|-
+| 17 || PB3
+|-
+| 18 || PB2
+|-
+| 19 || PB5
+|-
+| 20 || PB4
+|-
+| 21 || PB7
+|-
+| 22 || PB6
+|-
+| 23 || PB9
+|-
+| 24 || PB8
+|-
+| 25 || PB11
+|-
+| 26 || PB10
+|-
+| 27 || PB13
+|-
+| 28 || PB14
+|-
+| 29 || PB15
+|-
+| 30 || NC
+|-
+| 31 || NC
+|-
+| 32 || NC
+|-
+| 33 || PC7 (1 logic)
+|-
+| 34 || NC
+|-
+| 35 || PC3 (digital signal)
+|-
+| 36 || PC5 (digital signal)
+|-
+| 37 || GND
+|-
+| 38 || PC4 (digital signal)
+|-
+| 39 || NC
+|-
+| 40 || 
+|-
+| 41 || NC
+|-
+| 42 || 
+|-
+| 43 || NC
+|-
+| 44 || 
+|-
+| 45 || ??
+|-
+| 46 || 
+|-
+|}
+
+
 === LCD signals ===
 
 Write strobe signal (PC5):<br>
