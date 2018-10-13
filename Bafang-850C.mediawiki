@@ -193,6 +193,9 @@ The JTAG SWD pins are available on the board, on the pads as seen on next pictur
 | 3 || SWCLK
 |-
 | 4 || SWDIO
+|-
+| 5 || VCC 3.3V<br>
+(no need to connect if LCD is already powered on)
 |}
 
 [[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_850C_board-JTAG.jpg]]
