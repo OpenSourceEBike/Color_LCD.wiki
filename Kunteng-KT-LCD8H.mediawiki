@@ -1,0 +1,25 @@
+__TOC__
+
+= Board =
+
+Picture of the board:
+
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/xxx]]
+
+The backside of the board is glued to LCD. Seems the board has 2 layers.
+
+= Integrated ICs =
+
+== STM32F103RCT6 ==
+
+This is a 32 bits ARM Cortex M3.
+
+STM32F103RCT6 main characteristics:
+* Maximum Speed Up to 72MHz
+* Flash Memory: 256K
+* RAM: 48K
+* Package: LQFP64
+
+= Flash and debug =
+
+The JTAG SWD pins seems to be available on the board, on the pads J1.
