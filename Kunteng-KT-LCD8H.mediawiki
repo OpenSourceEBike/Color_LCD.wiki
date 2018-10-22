@@ -1,12 +1,22 @@
 __TOC__
 
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Kunteng_KT-LCD8H/Kunteng_KT-LCD8H-05.jpg]]
+
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Kunteng_KT-LCD8H/Kunteng_KT-LCD8H-06.jpg]]
+
 = Board =
 
 Picture of the board:
 
-[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/xxx]]
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Kunteng_KT-LCD8H/Kunteng_KT-LCD8H-01.jpg]]
 
-The backside of the board is glued to LCD. Seems the board has 2 layers.
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Kunteng_KT-LCD8H/Kunteng_KT-LCD8H-02.jpg]]
+
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Kunteng_KT-LCD8H/Kunteng_KT-LCD8H-03.jpg]]
+
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Kunteng_KT-LCD8H/Kunteng_KT-LCD8H-04.jpg]]
+
+Seems the board has 2 layers.
 
 = Integrated ICs =
 
