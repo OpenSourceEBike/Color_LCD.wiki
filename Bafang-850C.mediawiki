@@ -10,11 +10,15 @@ __TOC__
 
 Picture of the board:
 
-[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_850C_board-01.jpg]]
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C/Bafang_850C_board-01.jpg]]
 
 The backside of the board is glued to LCD. Seems the board has 2 layers.
 
 == LCD ==
+
+* 320 x 480 pixels
+* 3.5 inches
+* [https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C/GTV350MPZI04(ILI9481).pdf seems to use a similar to ILI9481 driver]
 
 === LCD flat connector wiring ===
 
@@ -118,17 +122,17 @@ NOTE: When the LCD flat cable is unconnected, the microcontroller keeps driving 
 === LCD signals ===
 
 Write strobe signal (PC5):<br>
-[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C-write_strobe_signal-01.bmp]]<br>
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C/Bafang_LCD_850C-write_strobe_signal-01.bmp]]<br>
 
-[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C-write_strobe_signal-02.bmp.bmp]]<br>
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C/Bafang_LCD_850C-write_strobe_signal-02.bmp.bmp]]<br>
 
-[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C-write_strobe_signal-03.bmp]]<br>
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C/Bafang_LCD_850C-write_strobe_signal-03.bmp]]<br>
 
 Chip select signal (PC4):<br>
-[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C-chip_select_signal-01.bmp]]
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C/Bafang_LCD_850C-chip_select_signal-01.bmp]]
 
 Command/data signal (PC3):<br>
-[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C-command_data_signal-01.bmp.bmp]]
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C/Bafang_LCD_850C-command_data_signal-01.bmp.bmp]]
 
 = Wiring =
 
@@ -169,9 +173,9 @@ R31 = 200kohms; R29 = 10kohms. Vout = Vin * (R2 / (R2+R1)); Vout = Vin * 0,048.
 |}
 
 Resources:
-* [https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/GD32F103xx_Datasheet_Rev2.4.pdf GD32F103xx_Datasheet_Rev2.4.pdf]
+* [https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C/GD32F103xx_Datasheet_Rev2.4.pdf GD32F103xx_Datasheet_Rev2.4.pdf]
 
-* [https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/GD32F10x_User_Manual_EN_V2.0.pdf GD32F10x_User_Manual_EN_V2.0.pdf]
+* [https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C/GD32F10x_User_Manual_EN_V2.0.pdf GD32F10x_User_Manual_EN_V2.0.pdf]
 
 == XL7015 ==
 
@@ -213,7 +217,7 @@ The JTAG SWD pins are available on the board, on the pads as seen on next pictur
 (no need to connect if LCD is already powered on)
 |}
 
-[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_850C_board-JTAG.jpg]]
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C/Bafang_850C_board-JTAG.jpg]]
 
 = USB =
 
