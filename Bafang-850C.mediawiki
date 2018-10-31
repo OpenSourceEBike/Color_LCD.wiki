@@ -14,13 +14,13 @@ Picture of the board:
 
 The backside of the board is glued to LCD. Seems the board has 2 layers.
 
-== LCD ==
+= LCD =
 
 * 320 x 480 pixels
 * 3.5 inches
 * [https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C/GTV350MPZI04(ILI9481).pdf seems to use a similar to ILI9481 driver]
 
-=== LCD flat connector wiring ===
+== LCD flat connector wiring ==
 
 {|
 | ''' PCB connector pin ''' || ''' Connection to '''
@@ -119,7 +119,7 @@ The backside of the board is glued to LCD. Seems the board has 2 layers.
 
 NOTE: When the LCD flat cable is unconnected, the microcontroller keeps driving the data lines with signals.
 
-=== LCD signals ===
+== LCD signals ==
 
 Write strobe signal (PC5):<br>
 [[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C/Bafang_LCD_850C-write_strobe_signal-01.bmp]]<br>
