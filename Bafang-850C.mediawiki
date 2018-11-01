@@ -1,5 +1,7 @@
 __TOC__
 
+Bafang 850C LCD is a color LCD that is manufactured by http://aptdevelop.com/.
+
 = How to open the LCD =
 
 # use something thin to force open the front cover, by making force on the sides of the case
@@ -198,6 +200,17 @@ U5, marked as ATMLH152 16B, is Two-wire Serial EEPROM of 2kbytes.
 
 * it is powered with 5V
 
+= USB =
+
+Although the USB pins are connected to the board (unknown connections to the board), the USB pins of the GDF32F103RET6 are both connected to GND.<br>
+Was verified that the USB pins are not connected to UART TX/RX pins that goes to the motor controller.<br>
+<br>
+Maybe the USB pins connected to board are needed for start charging of USB device.
+
+= Bootloader =
+
+Seems that original firmware includes a bootloader, because there is a Windows software provided by the manufacture that flash new firmware by the UART pins/wires that goes to the motor controller. The firmware file that is used to flash seems to be encrypted.
+
 = Flash and debug =
 
 The JTAG SWD pins are available on the board, on the pads as seen on next picture, with the following JTAG pins:
@@ -219,9 +232,3 @@ The JTAG SWD pins are available on the board, on the pads as seen on next pictur
 
 [[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_850C/Bafang_850C_board-JTAG.jpg]]
 
-= USB =
-
-Although the USB pins are connected to the board (unknown connections to the board), the USB pins of the GDF32F103RET6 are both connected to GND.<br>
-Was verified that the USB pins are not connected to UART TX/RX pins that goes to the motor controller.<br>
-<br>
-Can the USB pins connect so some UART port of microcontroller? maybe for a bootloader?
