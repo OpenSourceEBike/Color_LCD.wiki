@@ -156,11 +156,11 @@ Command/data signal (PC3):<br>
 
 = Integrated ICs =
 
-== GDF32F103RET6 ==
+== GD32F103RET6 ==
 
 This is a 32 bits ARM Cortex M3 that should be very similar to STM32F103.
 
-GDF32F103RET6 main characteristics:
+GD32F103RET6 main characteristics:
 * Maximum Speed Up to 108MHz
 * Flash Memory: 512K
 * RAM: 64K
