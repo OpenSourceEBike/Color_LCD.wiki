@@ -149,9 +149,9 @@ Command/data signal (PC3):<br>
 |-
 | black wire || GND ground
 |-
-| white wire || UART TX motor controller
+| green wire || UART TX motor controller
 |-
-| green wire || UART RX motor controller
+| white wire || UART RX motor controller
 |}
 
 = Integrated ICs =
