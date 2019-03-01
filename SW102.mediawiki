@@ -10,7 +10,7 @@ Although seems it is not possible to open this LCD without breaking/deform it, i
 # force gently to the side the plastic cover until you can remove the keypad plastic cover
 # you will find the firmware programming/debug pads under the keypad plastic cover
 
-The front glass and LCD are glued, there is no way to open without braking the case. I had to heat the plastic case and deform it until I could get the boards and LCD exposed.
+The front glass and LCD are glued, there is no way to open without breaking the case. I had to heat the plastic case and deform it until I could get the boards and LCD exposed.
 
 = Board =
 
