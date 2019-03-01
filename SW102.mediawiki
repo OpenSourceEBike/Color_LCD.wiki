@@ -51,4 +51,4 @@ Access to the board that has the firmware programming/debug pads doing this:
 # force gently to the side the plastic cover until you can remove the keypad plastic cover
 # you will find the firmware programming/debug pads under the keypad plastic cover
 
-[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/SW102/LCD_SW102-04.jpg]]
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/SW102/LCD_SW102-03.jpg]]
