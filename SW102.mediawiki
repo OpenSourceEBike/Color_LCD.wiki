@@ -1,0 +1,54 @@
+__TOC__
+
+SW102 LCD is monochrome graphic LCD with Bluetooth.
+
+= How to open the LCD =
+
+Although seems it is not possible to open this LCD without breaking/deform it, it is easy to access to the board that has the firmware programming/debug pads:
+
+# use something thin to slide on the sides on the keypad
+# force gently to the side the plastic cover until you can remove the keypad plastic cover
+# you will find the firmware programming/debug pads under the keypad plastic cover
+
+The front glass and LCD are glued, there is no way to open without braking the case. I had to heat the plastic case and deform it until I could get the boards and LCD exposed.
+
+= Board =
+
+There are 2 boards. The main board is the smaller one that has the NRF52 microcontroller and the bluetooth antenna. This board connects the the LCD board using a flat cable. The LCD boards seems to have all the circuit for the power and LCD control.
+
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/SW102/LCD_SW102-01.jpg]]
+
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/SW102/LCD_SW102-02.jpg]]
+
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/SW102/LCD_SW102-03.jpg]]
+
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/SW102/LCD_SW102-04.jpg]]
+
+= Integrated ICs =
+
+== nRF51822 ==
+
+16MHz ARM Cortex-M0
+
+Bluetooth Low Energy and 2.4 GHz SoC
+The nRF51822 is a general purpose, ultra-low power SoC ideally suited for Bluetooth® Low Energy and 2.4 GHz proprietary wireless applications. It is built around the 32-bit ARM® Cortex™-M0 CPU with 256/128 KB flash and 32/16 KB RAM. The flexible 2.4 GHz radio supports Bluetooth Low Energy and 2.4 GHz proprietary protocols, such as Gazell.
+
+It incorporates a rich selection of analog and digital peripherals that can interact directly without CPU intervention through the Programmable Peripheral Interconnect (PPI) system. Flexible GPIOs enables you to connect digital interfaces like SPI Master/slave, TWI Master and UART to any of the 31 GPIOs on the device.
+
+== XL7005 ==
+
+This is a DC-DC converter that converts the battery voltage to 5V (??).
+
+= Bootloader =
+
+It is possible that there is a Bluetooth bootloader based on the Nordic bootloader and probably with a custom encryption keys (locked bootloader that we can't use).
+
+= Flash and debug =
+
+Access to the board that has the firmware programming/debug pads doing this:
+
+# use something thin to slide on the sides on the keypad
+# force gently to the side the plastic cover until you can remove the keypad plastic cover
+# you will find the firmware programming/debug pads under the keypad plastic cover
+
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/SW102/LCD_SW102-04.jpg]]
