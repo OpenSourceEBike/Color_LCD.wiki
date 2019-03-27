@@ -46,12 +46,12 @@ This is a DC-DC converter that converts the battery voltage to 5V (??).
 Electric signal on the connector of flat cable. From left to right (starting counting near D5): 
 
 1 - UART tx (black wire of LCD cable)<br>
-2 - 3.3v<br>
+2 - UART rx (black wire of LCD cable)<br>
 3 - on/off button (3.3V when pressed and 0V otherwise)<br>
 4 - 3.3V<br>
 5 - 1.32V (maybe this is a voltage needed to NRF51)<br>
-6 - UART rx (black wire of LCD cable)<br>
-7 - 3.3V<br>
+6 - 3.3V Vcc<br>
+7 - 3.3V Vcc<br>
 8 - LCD data<br>
 9 - LCD clock<br>
 10 - LCD command/data<br>
