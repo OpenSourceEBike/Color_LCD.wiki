@@ -2,6 +2,8 @@ __TOC__
 
 SW102 LCD is a 64x128 pixels monochrome graphic LCD with Bluetooth.
 
+Our OpenSource firmware repository: https://github.com/OpenSource-EBike-firmware/SW102_LCD_Bluetooth
+
 = How to open the LCD =
 
 Although seems it is not possible to open this LCD without breaking/deform it, it is easy to access to the board that has the firmware programming/debug pads:
