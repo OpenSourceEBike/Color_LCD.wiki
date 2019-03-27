@@ -47,10 +47,10 @@ Electric signal on the connector of flat cable. From left to right (starting cou
 
 1 - UART tx (black wire of LCD cable)<br>
 2 - UART rx (black wire of LCD cable)<br>
-3 - on/off button (3.3V when pressed and 0V otherwise)<br>
-4 - 3.3V<br>
+3 - on/off button state (3.3V when pressed and 0V otherwise)<br>
+4 - enable/disable power circuit (1 logic to enable)<br>
 5 - 1.32V (maybe this is a voltage needed to NRF51)<br>
-6 - 3.3V Vcc<br>
+6 - GND<br>
 7 - 3.3V Vcc<br>
 8 - LCD data<br>
 9 - LCD clock<br>
