@@ -28,9 +28,9 @@ There are 2 boards. The main board is the smaller one that has the NRF52 microco
 
 = Integrated ICs =
 
-== nRF51822 ==
+== nRF51822-QFAC ==
 
-16MHz ARM Cortex-M0
+16MHz ARM Cortex-M0, 256 KBytes flash memory and 32 KBytes RAM memory.
 
 Package: QFN48 (48 pins).
 
