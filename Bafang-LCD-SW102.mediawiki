@@ -60,6 +60,8 @@ Electric signal on the connector of flat cable. From left to right (starting cou
 11 - 3.3V<br>
 12 - LCD chip select<br>
 
+Files recorded with [https://www.dreamsourcelab.com/product/dslogic-plus/ DSLogic logic analyzer], on the LCD data signals. Install DSLogic software and open the files to see the init sequence and regular data/pixels write to LCD: https://github.com/OpenSource-EBike-firmware/Color_LCD/tree/master/Bafang_LCD_SW102/DSLogic_save_files_LCD_data_signals
+
 = Bootloader =
 
 It is possible that there is a Bluetooth bootloader based on the Nordic bootloader and probably with a custom encryption keys (locked bootloader that we can't use).
