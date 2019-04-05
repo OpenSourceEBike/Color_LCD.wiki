@@ -1,0 +1,13 @@
+Bafang color LCD 500C is completely glued and is impossible to open without heavily damaging the enclosure. I had to destruct the enclosure to have access to the internals.
+
+This LCD seems to share some parts of the hardware with [[Bafang color LCD 850C]].
+
+Unlike 850C model, there is no hardware for a Real Time Clock and this means it is not possible to have a time and data on this LCD.
+
+This LCD has a tiny vibration motor to give haptic feedback to user.
+
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_color_LCD_500C/Bafang_500C_color_LCD-02.jpg]]
+
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_color_LCD_500C/Bafang_500C_color_LCD-03.jpg]]
+
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_color_LCD_500C/Bafang_500C_color_LCD-01.jpg]]
