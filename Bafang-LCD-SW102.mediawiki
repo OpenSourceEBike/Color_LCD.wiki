@@ -18,13 +18,13 @@ The front glass and LCD are glued, there is no way to open without breaking the 
 
 There are 2 boards. The main board is the smaller one that has the NRF52 microcontroller and the bluetooth antenna. This board connects the the LCD board using a flat cable. The LCD boards seems to have all the circuit for the power and LCD control.
 
-[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/SW102/LCD_SW102-01.jpg]]
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_SW102/LCD_SW102-01.jpg]]
 
-[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/SW102/LCD_SW102-02.jpg]]
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_SW102/LCD_SW102-02.jpg]]
 
-[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/SW102/LCD_SW102-03.jpg]]
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_SW102/LCD_SW102-03.jpg]]
 
-[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/SW102/LCD_SW102-04.jpg]]
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_SW102/LCD_SW102-04.jpg]]
 
 = Integrated ICs =
 
@@ -72,4 +72,4 @@ Access to the board that has the firmware programming/debug pads doing this:
 # force gently to the side the plastic cover until you can remove the keypad plastic cover
 # you will find the firmware programming/debug pads under the keypad plastic cover
 
-[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/SW102/LCD_SW102-03.jpg]]
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_SW102/LCD_SW102-03.jpg]]
