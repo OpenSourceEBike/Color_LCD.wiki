@@ -16,7 +16,7 @@ The front glass and LCD are glued, there is no way to open without breaking the 
 
 = Board =
 
-There are 2 boards. The main board is the smaller one that has the NRF52 microcontroller and the bluetooth antenna. This board connects the the LCD board using a flat cable. The LCD boards seems to have all the circuit for the power and LCD control.
+There are 2 boards. The main board is the smaller one that has the NRF51 microcontroller and the bluetooth antenna. This board connects the the LCD board using a flat cable. The LCD boards seems to have all the circuit for the power and LCD control.
 
 [[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_SW102/LCD_SW102-01.jpg]]
 
