@@ -47,7 +47,7 @@ This is a DC-DC converter that converts the battery voltage to 1.32V (maybe to t
 
 Electric signal on the connector of flat cable. From left to right (starting counting near D5): 
 
-1 - UART tx (black wire of LCD cable)<br>
+1 - UART tx (green wire of LCD cable)<br>
 2 - UART rx (black wire of LCD cable)<br>
 3 - on/off button state (3.3V when pressed and 0V otherwise)<br>
 4 - enable/disable power circuit (1 logic to enable)<br>
