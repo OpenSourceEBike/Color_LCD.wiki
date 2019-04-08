@@ -50,7 +50,7 @@ Green - UART TX<br>
 Black - UART RX<br>
 Red - GND<br>
 Blue - LOCK<br>
-Yellow - 36V<br>
+Yellow - V+<br>
 
 Electric signal on the connector of flat cable. From left to right (starting counting near D5): 
 
