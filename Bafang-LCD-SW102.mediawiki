@@ -8,15 +8,9 @@ Our OpenSource firmware repository: https://github.com/OpenSource-EBike-firmware
 
 Although seems it is not possible to open this LCD without breaking/deform it, it is easy to access to the board that has the firmware programming/debug pads:
 
-# Remove Up/Down keypad cover with a cutter by gently levering it out (you can leave the M button lid in place)
-[[https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/SW102_OpenForProgramming_1.jpg]]
-
-# Cut in between the cases edge and key pad and repeating this over and over again until you can lift of the key pad by gently levering it out. Don't cut in between LCD and keypad because it is very likely that the glass will break.
-[[https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/SW102_OpenForProgramming_2.jpg]]
-[[https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/SW102_OpenForProgramming_3.jpg]]
-
-# you will find the firmware programming/debug pads under the keypad plastic cover
-[[https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/SW102_OpenForProgramming_4.jpg]]
+# Remove Up/Down keypad cover with a cutter by gently levering it out (you can leave the M button lid in place [[https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/SW102_OpenForProgramming_1.jpg]]
+# Cut in between the cases edge and key pad and repeating this over and over again until you can lift of the key pad by gently levering it out. Don't cut in between LCD and keypad because it is very likely that the glass will break. [[https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/SW102_OpenForProgramming_2.jpg]] [[https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/SW102_OpenForProgramming_3.jpg]]
+# you will find the firmware programming/debug pads under the keypad plastic cover [[https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/SW102_OpenForProgramming_4.jpg]]
 
 The front glass and LCD are glued, there is no way to open without breaking the case. I had to heat the plastic case and deform it until I could get the boards and LCD exposed.
 
