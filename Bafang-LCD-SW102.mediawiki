@@ -44,6 +44,13 @@ It incorporates a rich selection of analog and digital peripherals that can inte
 This is a DC-DC converter that converts the battery voltage to 1.32V (maybe to the NRF microcontroller??) and other IC on the board after converts to 3.3V.
 
 == Eletric signals ==
+Electric signals of the display cable: 
+
+Green - UART TX<br>
+Black - UART RX<br>
+Red - GND<br>
+Blue - LOCK<br>
+Yellow - 36V<br>
 
 Electric signal on the connector of flat cable. From left to right (starting counting near D5): 
 
