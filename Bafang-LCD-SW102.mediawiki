@@ -50,7 +50,7 @@ Green - UART TX<br>
 Black - UART RX<br>
 Red - GND<br>
 Blue - LOCK<br>
-Yellow - V+<br>
+Yellow - BAT+<br>
 
 Electric signal on the connector of flat cable. From left to right (starting counting near D5): 
 
@@ -58,13 +58,13 @@ Electric signal on the connector of flat cable. From left to right (starting cou
 2 - UART rx (black wire of LCD cable)<br>
 3 - on/off button state (3.3V when pressed and 0V otherwise)<br>
 4 - enable/disable power circuit (1 logic to enable)<br>
-5 - 1.32V (maybe this is a voltage needed to NRF51)<br>
+5 - BAT+ (Voltage Divider 300k/16k)<br>
 6 - GND<br>
-7 - 3.3V Vcc<br>
+7 - 3.3V Vdd<br>
 8 - LCD data<br>
 9 - LCD clock<br>
 10 - LCD command/data<br>
-11 - 3.3V<br>
+11 - LCD reset<br>
 12 - LCD chip select<br>
 
 Files recorded with [https://www.dreamsourcelab.com/product/dslogic-plus/ DSLogic logic analyzer], on the LCD data signals. Install DSLogic software and open the files to see the init sequence and regular data/pixels write to LCD: https://github.com/OpenSource-EBike-firmware/Color_LCD/tree/master/Bafang_LCD_SW102/DSLogic_save_files_LCD_data_signals
