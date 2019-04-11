@@ -41,9 +41,14 @@ It incorporates a rich selection of analog and digital peripherals that can inte
 
 == XL7005 ==
 
-This is a DC-DC converter that converts the battery voltage to 1.32V (maybe to the NRF microcontroller??) and other IC on the board after converts to 3.3V.
+This is a DC/DC converter that converts the battery voltage to 3.3V.
+
+== MP1541DJ ==
+
+There is a SOT23-5 IC (|B3YW with Y-Year code and W-Week code) which is a step up converter (from 3.3V) feeding the OLED Operating voltage supply Vpp with 11.5V.
 
 == Eletric signals ==
+
 Electric signals of the display cable: 
 
 Green - UART TX<br>
