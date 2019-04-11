@@ -57,6 +57,22 @@ Red - GND<br>
 Blue - LOCK<br>
 Yellow - BAT+<br>
 
+Electric signals of the flat cable to the LCD module:
+
+1 - NC<br>
+2 - VPP<br>
+3 - VCOMH<br>
+4 - VDD<br>
+5 - IM1<br>
+6 - IREF<br>
+7 - CS<br>
+8 - RES<br>
+9 - A0<br>
+10 - D0<br>
+11 - D1<br>
+12 - VSS<br>
+13 - NC<br>
+
 Electric signal on the connector of flat cable. From left to right (starting counting near D5): 
 
 1 - UART tx (green wire of LCD cable)<br>
