@@ -90,6 +90,13 @@ Electric signal on the connector of flat cable. From left to right (starting cou
 
 Files recorded with [https://www.dreamsourcelab.com/product/dslogic-plus/ DSLogic logic analyzer], on the LCD data signals. Install DSLogic software and open the files to see the init sequence and regular data/pixels write to LCD: https://github.com/OpenSource-EBike-firmware/Color_LCD/tree/master/Bafang_LCD_SW102/DSLogic_save_files_LCD_data_signals
 
+= Eagle schematic =
+
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/SW102_nRF51x22.png]]
+The schematic shows the pin assignment of the MCU and some of the more important circuitry. Component values of the RF part and decoupling capacitors are assumed from reference design and not actually measured.<br>
+You can find the Eagle CAD file here:<br>
+[https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/SW102_nRF51x22.sch]
+
 = Bootloader =
 
 It is possible that there is a Bluetooth bootloader based on the Nordic bootloader and probably with a custom encryption keys (locked bootloader that we can't use).
