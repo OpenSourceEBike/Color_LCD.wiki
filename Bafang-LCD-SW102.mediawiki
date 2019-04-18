@@ -1,8 +1,9 @@
 __TOC__
 
-SW102 LCD is a 64x128 pixels monochrome graphic LCD with Bluetooth.
+SW102 LCD is a 64x128 pixels monochrome graphic LCD with Bluetooth. It is produced by [http://www.topology-tech.com/c-detail?id=3 Topology Tech] and it can be bought on many online shops as the "Bafang LCD SW102".
 
-Our OpenSource firmware repository: https://github.com/OpenSource-EBike-firmware/SW102_LCD_Bluetooth
+* Our OpenSource firmware repository: https://github.com/OpenSource-EBike-firmware/SW102_LCD_Bluetooth
+* Forum message for our development: https://endless-sphere.com/forums/viewtopic.php?f=30&t=99698
 
 = How to open the LCD =
 
