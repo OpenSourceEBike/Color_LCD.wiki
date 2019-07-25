@@ -202,6 +202,11 @@ U5, marked as ATMLH152 16B, is Two-wire Serial EEPROM of 2kbytes.
 
 * it is powered with 5V
 
+== TI 82 2512 ==
+
+This integrated circuit may be responsible to control the USB charger. Seems that the microcontroller pin 17 / PA3 controls a line of this integrate circuit.
+
+
 = USB =
 
 Although the USB pins are connected to the board (unknown connections to the board), the USB pins of the GDF32F103RET6 are both connected to GND.<br>
