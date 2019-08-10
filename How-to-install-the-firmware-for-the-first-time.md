@@ -1,3 +1,6 @@
+The bad news: The installation is done via a command line tool called openocd, so you'll need to use a windows command shell.
+The good news: You'll only need to do this once, after this point you can close your unit up and future updates are done via bluetooth.
+
 ## Install the ST-LINK software
 Before connecting the ST-LINK to your machine (Windows or Linux), [download the driver here](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-utilities/stsw-link009.html). Scroll down to the bottom of the page to the "GET SOFTWARE" section and download "STSW-LINK009".
 
