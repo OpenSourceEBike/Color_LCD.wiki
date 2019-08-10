@@ -11,7 +11,7 @@ Although seems it is not possible to open this LCD without breaking/deform it, i
 
 Leave the Up/Down keypad lid and the M button lid in place.
 
-Cut in between the cases edge and keypad and repeating this over and over again until you can lift of the key pad by gently levering it out. You will need to run a [shop knife](https://www.amazon.com/Stanley-10-099-Classic-Retractable-Utility/dp/B00002X204/ref=sr_1_6?keywords=shop+knife&qid=1565475018&s=gateway&sr=8-6) repeatedly from left to right and top to bottom on the bottom three sides of the keypad.  Don't cut in between LCD and keypad because it is very likely that the glass will break. 
+Cut in between the cases edge and keypad and repeating this over and over again until you can lift of the key pad by gently levering it out. You will need to run a [https://www.amazon.com/Stanley-10-099-Classic-Retractable-Utility/dp/B00002X204/ref=sr_1_6?keywords=shop+knife&qid=1565475018&s=gateway&sr=8-6 shop knife] repeatedly from left to right and top to bottom on the bottom three sides of the keypad.  Don't cut in between LCD and keypad because it is very likely that the glass will break. 
 
 It helps to hold the bottom part of the case in a vice (not too tightly) so you can cut without hurting yourself or the plastic.  After about 10 passes on each of the three sides you will feel the pressure increase because you are through the glue and now just scraping on the plastic. 
 
@@ -19,10 +19,25 @@ At that point take a very small screwdriver (or other flat implement) and slide 
 
 Once the keypad begins to lift you can insert a second small screwdriver on the other side of the bottom edge to help the glue release.  After the keypad is mostly out, gently pull it from the screen and the glue between it and the screen should release.  Do not insert anything between the screen and the keypad or you risk breaking wires or the glass.
 
-[[https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/SW102_OpenForProgramming_1.jpg]] [[https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/SW102_OpenForProgramming_2.jpg]]
+Cutting along the right:
+
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/SW102_OpenForProgramming_1.jpg]] 
+
+Cutting along the left:
+
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/SW102_OpenForProgramming_2.jpg]]
+
+Cutting along the bottom:
+
 [[https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/SW102_OpenForProgramming_3.jpg]]
+
+IMPORTANT: Notice how the keypad has a top and a bottom part. Pry up (gently) ONLY on that bottom part.  Your tiny screwdriver will be pressed down between the bottom part of the keypad and the side of the case, then you will slightly pry it up to get the glue to release.
+
 [[https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/SW102_OpenForProgramming_4.jpg]]
-# you will find the firmware programming/debug pads under the keypad plastic cover [[https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/SW102_OpenForProgramming_5.jpg]]
+
+You will find the firmware programming/debug pads under the keypad plastic cover.  At this point it is a good time to scrape off any remaining glue, so that when you later go to reglue the keypad (use a TINY amount of glue) you'll have a good flat base.  If you leave too much old glue in, you'll find the bottom button is hard to push.  Probably best to test that before reglueing the unit.
+
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/SW102_OpenForProgramming_5.jpg]]
 
 The front glass and LCD are glued, there is no way to open without breaking the case. I had to heat the plastic case and deform it until I could get the boards and LCD exposed.
 
