@@ -13,7 +13,7 @@ We will use version 20190715, extract the files to a folder.
 Of course, you need our firmware.  Download the latest version from [here](https://github.com/OpenSource-EBike-firmware/SW102_LCD_Bluetooth/releases) into your openocd/bin directory.  You will only need the sw102-full-0.19.xxx.hex file for now.  For any later updates you'll just use our bluetooth bootloader and update the software via your Android or iOS phone.
 
 ## Test your electrical connection to the SW102
-It's time to connect your ST-LINK, your SW102 and your machine! Your SW102 will turn on and it will take Windows a minute to install the drivers.
+It's time to connect your ST-LINK, your SW102 and your machine! Your SW102 will turn on and it will take Windows a minute to install the drivers.  If you have the SW102 already connected to your battery pack, make sure the battery is **OFF** while doing this installation.  The power for your SW102 will come from the ST-LINK **ONLY**.
 
 Open a terminal and navigate to the openocd/bin/ folder (tip: open the folder from the explorer and in the path bar type "cmd", a command prompt opens located on the folder directly). Run the following command to start OpenOCD and connect the ST-LINK:
 
