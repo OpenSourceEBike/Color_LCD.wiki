@@ -13,11 +13,7 @@ Leave the Up/Down keypad lid and the M button lid in place.
 
 Cut in between the cases edge and keypad and repeating this over and over again until you can lift of the key pad by gently levering it out. You will need to run a [https://www.amazon.com/Stanley-10-099-Classic-Retractable-Utility/dp/B00002X204/ref=sr_1_6?keywords=shop+knife&qid=1565475018&s=gateway&sr=8-6 shop knife] repeatedly from left to right and top to bottom on the bottom three sides of the keypad.  Don't cut in between LCD and keypad because it is very likely that the glass will break. 
 
-It helps to hold the bottom part of the case in a vice (not too tightly) so you can cut without hurting yourself or the plastic.  After about 10 passes on each of the three sides you will feel the pressure increase because you are through the glue and now just scraping on the plastic. 
-
-At that point take a very small screwdriver (or other flat implement) and slide it vertically down into the bottom edge of the case.  Try to put it about 25% in from the left side and press pretty firmly down so you can push between the bottom part of the keypad and the case.  It is important to notice that the keypad comes in two parts - the top movable part with the buttons and the bottom rigid part.  You want to pry only on that bottom part (see photo of the keypad standalone so you understand).  You can pry the bottom part of the keypad up with slight but constant pressure until the remaining glue begins to unpeel.  If it isn't going well, either cut some more or try prying up on the bottom edge about 25% in from the right side.  
-
-Once the keypad begins to lift you can insert a second small screwdriver on the other side of the bottom edge to help the glue release.  After the keypad is mostly out, gently pull it from the screen and the glue between it and the screen should release.  Do not insert anything between the screen and the keypad or you risk breaking wires or the glass.
+It helps to hold the bottom part of the case in a vice (not too tightly) so you can cut without hurting yourself or the plastic.  
 
 Cutting along the right:
 
@@ -30,6 +26,12 @@ Cutting along the left:
 Cutting along the bottom:
 
 [[https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/SW102_OpenForProgramming_3.jpg]]
+
+After about 10 passes on each of the three sides you will feel the pressure increase because you are through the glue and now just scraping on the plastic. 
+
+At that point take a very small screwdriver (or other flat implement) and slide it vertically down into the bottom edge of the case.  Try to put it about 25% in from the left side and press pretty firmly down so you can push between the bottom part of the keypad and the case.  It is important to notice that the keypad comes in two parts - the top movable part with the buttons and the bottom rigid part.  You want to pry only on that bottom part (see photo of the keypad standalone so you understand).  You can pry the bottom part of the keypad up with slight but constant pressure until the remaining glue begins to unpeel.  If it isn't going well, either cut some more or try prying up on the bottom edge about 25% in from the right side.  
+
+Once the keypad begins to lift you can insert a second small screwdriver on the other side of the bottom edge to help the glue release.  After the keypad is mostly out, gently pull it from the screen and the glue between it and the screen should release.  Do not insert anything between the screen and the keypad or you risk breaking wires or the glass.
 
 IMPORTANT: Notice how the keypad has a top and a bottom part. Pry up (gently) ONLY on that bottom part.  Your tiny screwdriver will be pressed down between the bottom part of the keypad and the side of the case, then you will slightly pry it up to get the glue to release.
 
