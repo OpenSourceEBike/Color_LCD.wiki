@@ -9,10 +9,11 @@ SW102 LCD is a 64x128 pixels monochrome graphic LCD with Bluetooth. It is produc
 
 Although seems it is not possible to open this LCD without breaking/deform it, it is easy to access to the board that has the firmware programming/debug pads.  Please work carefully and slowly, referring frequently to these instructions:
 
-# Leave the Up/Down keypad lid and the M button lid in place.
-Cut in between the cases edge and keypad and repeating this over and over again until you can lift of the key pad by gently levering it out. You will need to run a shop knife repeatedly from left to right and top to bottom on the three sides of the keypad.  Don't cut in between LCD and keypad because it is very likely that the glass will break. 
+Leave the Up/Down keypad lid and the M button lid in place.
 
-It helps to hold the bottom part of the case in a vice (not to tightly) so you can cut without hurting yourself or the plastic.  After about 10 passes on each of the three sides you will feel the pressure increase because you are through the glue and now just scraping on the plastic. 
+Cut in between the cases edge and keypad and repeating this over and over again until you can lift of the key pad by gently levering it out. You will need to run a [shop knife](https://www.amazon.com/Stanley-10-099-Classic-Retractable-Utility/dp/B00002X204/ref=sr_1_6?keywords=shop+knife&qid=1565475018&s=gateway&sr=8-6) repeatedly from left to right and top to bottom on the bottom three sides of the keypad.  Don't cut in between LCD and keypad because it is very likely that the glass will break. 
+
+It helps to hold the bottom part of the case in a vice (not too tightly) so you can cut without hurting yourself or the plastic.  After about 10 passes on each of the three sides you will feel the pressure increase because you are through the glue and now just scraping on the plastic. 
 
 At that point take a very small screwdriver (or other flat implement) and slide it vertically down into the bottom edge of the case.  Try to put it about 25% in from the left side and press pretty firmly down so you can push between the bottom part of the keypad and the case.  It is important to notice that the keypad comes in two parts - the top movable part with the buttons and the bottom rigid part.  You want to pry only on that bottom part (see photo of the keypad standalone so you understand).  You can pry the bottom part of the keypad up with slight but constant pressure until the remaining glue begins to unpeel.  If it isn't going well, either cut some more or try prying up on the bottom edge about 25% in from the right side.  
 
