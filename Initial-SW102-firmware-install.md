@@ -1,6 +1,32 @@
 * The bad news: The installation is done via a command line tool called openocd, so you'll need to use a windows command shell.
 * The good news: You'll only need to do this once, after this point you can close your unit up and future updates are done via bluetooth.
 
+## Open the SW102
+This procedure is quite doable, but you must read [these instructions](https://github.com/OpenSource-EBike-firmware/Color_LCD/wiki/Bafang-LCD-SW102#How_to_open_the_LCD) and work carefully and slowly.
+
+## Temporarily solder the wires for programming
+To make programming easier you will install four wires, each about 1" long.  You should select wires that fit the cable that comes with your ST-LINK programmer.  You can solder these wires with the circuit board in-place if you are careful, or you can slide the circuit board out of the case for soldering, but be careful of the short ribbon cable that connects the board to the screen circuit board.  Steps to follow:
+
+* Use a very fine tip soldering iron.  Something similar to [this](https://www.amazon.com/Vastar-Soldering-Iron-Full-Welding/dp/B01712N5C4/ref=sxin_3_osp18-5bddfe5a_cov?ascsubtag=5bddfe5a-5f09-4448-804c-13db1e65e880&creativeASIN=B01712N5C4&cv_ct_id=amzn1.osp.5bddfe5a-5f09-4448-804c-13db1e65e880&cv_ct_pg=search&cv_ct_wn=osp-search&keywords=fine+tip+soldering+iron&linkCode=oas&pd_rd_i=B01712N5C4&pd_rd_r=2baacd3a-43e8-4f34-86b1-0ec0352e0ce0&pd_rd_w=2gIGD&pd_rd_wg=IOrKb&pf_rd_p=c501273b-119a-4fc9-ad78-eda5006b0be9&pf_rd_r=D2CPRSTFGCSJW8E58DYX&qid=1565476240&s=gateway&tag=thewire06oa-20).  This is especially true if you are soldering the wires with the circuit board inside the case.
+* Before soldering the wires 'tin' each of the four pads with solder.  By this we mean, use the tip of your soldering iron to melt a small dot of solder onto each of the pads.  You can then tap that dot with your soldering iron to make sure it takes a pleasing round shape.  The four pads are vertically on the right side of the keypad PCB.  From top to bottom they are "GND, CLK, DIO, 3V3".
+* Take your four temporary 1" long wires and tin one end of each wire with a little bit of solder.
+* For each wire, hold it against the pad and heat the wire with the soldering iron until the wire and solder melt to the pad.
+* Use a magnifying glass to make sure you haven't shorted any pads/wires together
+* Attach the wires to the ST-LINK as follows:
+
+|SW102|ST-LINK|
+|-----|-------|
+|GND|GND|
+|CLK|SWCLK|
+|DIO|SWDIO|
+|3V3|3.3V **VERY IMPORTANT DO NOT ACCIDENTALLY CONNECT TO 5V**|
+
+* After programming (per these instructions) and once you see that the device GUI starts up, you'll know that you will never need to do this ST-LINK step again.  At that point use your soldering iron to remove the four wires, close up the unit and confirm that all the buttons work before gluing the device closed again (with a tiny amount of weak glue).
+
+![](https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_SW102/program-wires.jpg)
+
+
+
 ## Install the ST-LINK software
 Before connecting the ST-LINK to your machine (Windows or Linux), [download the driver here](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-utilities/stsw-link009.html). Scroll down to the bottom of the page to the "GET SOFTWARE" section and download "STSW-LINK009".
 
