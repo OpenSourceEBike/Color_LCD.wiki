@@ -14,7 +14,7 @@ It's time to connect your ST-LINK, your SW102 and your machine! Your SW102 will 
 
 Open a terminal and navigate to the openocd/bin/ folder (tip: open the folder from the explorer and in the path bar type "cmd", a command prompt opens located on the folder directly). Run the following command to start OpenOCD and connect the ST-LINK:
 
-> openocd -f stlink_nrf51.cfg
+> openocd -f ..\share\openocd\scripts\interface\stlink.cfg -f ..\share\openocd\scripts\target\nrf51.cfg
 
 You should then see something like this:
 
