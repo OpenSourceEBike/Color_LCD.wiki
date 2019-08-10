@@ -18,11 +18,13 @@ Open a terminal and navigate to the openocd/bin/ folder (tip: open the folder fr
 
 You should then see something like this:
 
-> Open On-Chip Debugger 0.9.0 (2019-02-10)
-> [...]
-> Info: STLINK V2J17S4 (API V2) VID:PID 0483:3748
-> Info: Target voltage: 3.237541
-> Info: nrf51.cpu: hardware has 4 breakpoints, 2 watchpoints
+``` 
+Open On-Chip Debugger 0.9.0 (2019-02-10)
+[...]
+Info: STLINK V2J17S4 (API V2) VID:PID 0483:3748
+Info: Target voltage: 3.237541
+Info: nrf51.cpu: hardware has 4 breakpoints, 2 watchpoints
+```
 
 If it instead says:
 
