@@ -4,7 +4,7 @@ Note: for initial installation you don't want this page.  Go [here](https://gith
 
 We haven't written instructions on how to use the Bluetooth updater yet. But in short:
 
-* Install "nRF Toolbox" from your appstore of choice (Google Play or whatever)
+* Install "nRF Toolbox" from your [appstore](https://play.google.com/store/apps/details?id=no.nordicsemi.android.nrftoolbox) of choice 
 * Download our sw102-otauptdate-xxx.zip file onto your phone (do not unzip)
 * Press and hold the M key on the SW102, then press and hold the power button. Keep both buttons pressed down for at least eight seconds. You can then release the buttons. You will know you are in the bootloader if the screen stays dark.
 * Run the "nRF Toolbox" app and click on "DFU" (for device firmware upgrade)
