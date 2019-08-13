@@ -4,6 +4,9 @@
 ## Open the SW102
 This procedure is quite doable, but you must read [these instructions](https://github.com/OpenSource-EBike-firmware/Color_LCD/wiki/Bafang-LCD-SW102#How_to_open_the_LCD) and work carefully and slowly.
 
+## (Optional) Remove the keypad PCB from the case
+If you feel you want better access for soldering, you can carefully remove the keypad circuit board from the case and use your fingernail to unlatch the ribbon cable on the back connector.  You'll need to reattach the cable afterwards, but it makes it easier for you to access the pads for soldering.
+
 ## Temporarily solder the wires for programming
 To make programming easier you will install four wires, each about 1" long.  You should select wires that fit the cable that comes with your ST-LINK programmer.  You can solder these wires with the circuit board in-place if you are careful, or you can slide the circuit board out of the case for soldering, but be careful of the short ribbon cable that connects the board to the screen circuit board.  Steps to follow:
 
@@ -33,7 +36,7 @@ Before connecting the ST-LINK to your machine (Windows or Linux), [download the 
 ## Install the OpenOCD software
 After installing the ST-LINK driver, we need OpenOCD. OpenOCD is a great free tool that we will use to talk to the SW102 with the ST-LINK. [Download the binaries here](http://gnutoolchains.com/arm-eabi/openocd/).
 
-We will use version 20190715, extract the files to a folder.
+We will use version 20190210, extract the files to a folder.
 
 ## Download sw102-full-xxx.hex
 Of course, you need our firmware.  Download the latest version from [here](https://github.com/OpenSource-EBike-firmware/SW102_LCD_Bluetooth/releases) into your openocd/bin directory.  You will only need the sw102-full-0.19.xxx.hex file for now.  For any later updates you'll just use our bluetooth bootloader and update the software via your Android or iOS phone.
