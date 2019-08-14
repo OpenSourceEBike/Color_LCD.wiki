@@ -29,10 +29,24 @@ To make programming easier you will install four wires, each about 1" long.  You
 ![](https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_LCD_SW102/program-wires.jpg)
 
 
-
 ## Install the ST-LINK software
 Before connecting the ST-LINK to your machine (Windows or Linux), [download the driver here](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-utilities/stsw-link009.html). Scroll down to the bottom of the page to the "GET SOFTWARE" section and download "STSW-LINK009".
 
+## Stand Alone Programming for Windows
+For Windows we packed a stand alone flash program. Download [this zip file](https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/SW102_First_Install_Windows.zip) and unzip it somewhere on your computer. Download the latest full version hex file from [here](https://github.com/OpenSource-EBike-firmware/SW102_LCD_Bluetooth/releases) into the unzipped "SW102_First_Install_Windows" folder.<br>
+Now you can hit "start.bat" and follow the instructions on the screen!<br>
+Common error message are:<br><br>
+No STLink connected at all (or no drivers installed):
+![](https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/STLink_ErrorNoDevice.jpg)
+
+Connection to the SW102 wrong or bad:
+![](https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/STLink_ErrorWires.jpg)
+
+If everything went well it should look like this:
+![](https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/STLink_FlashingOK.jpg)
+
+
+# Legacy Manual Installation (Skip this if you use the tool above)
 ## Install the OpenOCD software
 After installing the ST-LINK driver, we need OpenOCD. OpenOCD is a great free tool that we will use to talk to the SW102 with the ST-LINK. [Download the binaries here](http://gnutoolchains.com/arm-eabi/openocd/).
 
