@@ -1,4 +1,4 @@
-* The bad news: The installation is done via a command line tool called openocd, so you'll need to use a windows command shell.  Also opening the SW102 is tedious.
+* The bad news: Opening the SW102 and soldering the debug wires is tedious.
 * The good news: You'll only need to do this once, after this point you can close your unit up and future updates are done via bluetooth.
 
 ## Open the SW102
