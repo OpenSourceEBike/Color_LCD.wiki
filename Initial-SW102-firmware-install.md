@@ -45,7 +45,10 @@ Connection to the SW102 wrong or bad:
 If everything went well it should look like this:
 ![](https://github.com/OpenSource-EBike-firmware/Color_LCD/blob/master/Bafang_LCD_SW102/STLink_FlashingOK.jpg)
 
-
+## Done!
+If all went well you can now see the GUI running on our device (with a simulated motor).  If something doesn't work please capture any console output, and describe what happened in a [github bug report](https://github.com/OpenSource-EBike-firmware/SW102_LCD_Bluetooth/issues) - we will help.
+<br>
+<br>
 # Legacy Manual Installation (Skip this if you use the tool above)
 ## Install the OpenOCD software
 After installing the ST-LINK driver, we need OpenOCD. OpenOCD is a great free tool that we will use to talk to the SW102 with the ST-LINK. [Download the binaries here](http://gnutoolchains.com/arm-eabi/openocd/).
@@ -134,6 +137,3 @@ target halted due to debug-request, current mode: Thread
 xPSR: 0xc1000000 pc: 0x000006d0 msp: 0x000007c0
 shutdown command invoked
 ```
-
-## Done!
-If all went well you can now see the GUI running on our device (with a simulated motor).  If something doesn't work please capture any console output, and describe what happened in a [github bug report](https://github.com/OpenSource-EBike-firmware/SW102_LCD_Bluetooth/issues) - we will help.
