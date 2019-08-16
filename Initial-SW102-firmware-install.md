@@ -24,7 +24,7 @@ Attach the wires to the ST-LINK as follows:
 |DIO|SWDIO|
 |3V3|3.3V **VERY IMPORTANT DO NOT ACCIDENTALLY CONNECT TO 5V**|
 
-Start the [Windows Tool](https://github.com/OpenSource-EBike-firmware/Color_LCD/wiki/Initial-SW102-firmware-install/_edit#stand-alone-programming-for-windows), hit 'f' and the tool waits 10 seconds so you can get prepared by pressing the pin header against the debug pad (watch the orientation!):<br><br>
+Start the [Windows Tool](https://github.com/OpenSource-EBike-firmware/Color_LCD/wiki/Initial-SW102-firmware-install#stand-alone-programming-for-windows), hit 'f' and the tool waits 10 seconds so you can get prepared by pressing the pin header against the debug pad (watch the orientation!):<br><br>
 ![](https://raw.githubusercontent.com/OpenSource-EBike-firmware/Color_LCD/master/Bafang_LCD_SW102/Solderless_Flashing_4.jpg)
 
 ## Temporarily solder the wires for programming
