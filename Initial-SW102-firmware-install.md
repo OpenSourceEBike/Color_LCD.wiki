@@ -7,6 +7,26 @@ This procedure is quite doable, but you must read [these instructions](https://g
 ## (Optional) Remove the keypad PCB from the case
 If you feel you want better access for soldering, you can carefully remove the keypad circuit board from the case and use your fingernail to unlatch the ribbon cable on the back connector.  You'll need to reattach the cable afterwards, but it makes it easier for you to access the pads for soldering.
 
+## Solderless connection to debug pads
+If you don't have a solder iron at hand you can also program the SW102 by a solderless programming method. For this you need<br>
+**2.54 to 2.0mm Jumper Wires** [like this one](https://www.adafruit.com/product/1919)<br>
+**2.0mm pitch pin header** [like this one](https://www.adafruit.com/product/2671)<br>
+<br>
+Seperate four wires and put the pin header into the 2.0mm end like on this picture:<br><br>
+![](https://raw.githubusercontent.com/OpenSource-EBike-firmware/Color_LCD/master/Bafang_LCD_SW102/Solderless_Flashing_2.jpg)
+<br>
+Attach the wires to the ST-LINK as follows:
+
+|SW102|ST-LINK|
+|-----|-------|
+|GND|GND|
+|CLK|SWCLK|
+|DIO|SWDIO|
+|3V3|3.3V **VERY IMPORTANT DO NOT ACCIDENTALLY CONNECT TO 5V**|
+
+Start the [Windows Tool](https://github.com/OpenSource-EBike-firmware/Color_LCD/wiki/Initial-SW102-firmware-install/_edit#stand-alone-programming-for-windows), hit 'f' and the tool waits 10 seconds so you can get prepared by pressing the pin header against the debug pad (watch the orientation!):
+![](https://raw.githubusercontent.com/OpenSource-EBike-firmware/Color_LCD/master/Bafang_LCD_SW102/Solderless_Flashing_4.jpg)
+
 ## Temporarily solder the wires for programming
 To make programming easier you will install four wires, each about 1" long.  You should select wires that fit the cable that comes with your ST-LINK programmer.  You can solder these wires with the circuit board in-place if you are careful, or you can slide the circuit board out of the case for soldering, but be careful of the short ribbon cable that connects the board to the screen circuit board.  Steps to follow:
 
