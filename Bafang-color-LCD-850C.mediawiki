@@ -204,8 +204,7 @@ U5, marked as ATMLH152 16B, is Two-wire Serial EEPROM of 2kbytes.
 
 == TI 82 2512 ==
 
-This integrated circuit may be responsible to control the USB charger. Seems that the microcontroller pin 17 / PA3 controls a line of this integrate circuit.
-
+This integrated circuit may be responsible to control the USB charger. The microcontroller pin 17 / PA3 controls a line of this integrated circuit to enable/disable the USB charger.
 
 = USB =
 
