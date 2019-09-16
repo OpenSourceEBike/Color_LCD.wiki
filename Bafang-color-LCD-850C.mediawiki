@@ -45,13 +45,13 @@ The backside of the board is glued to LCD. Seems the board has 2 layers.
 |-
 | 8 || GND
 |-
-| 9 || PC4 (chip select signal ??)
+| 9 || PC4 (chip select signal)
 |-
-| 10 || PC3  (command/data signal ??)
+| 10 || PC3  (command/data signal)
 |-
-| 11 || PC5 (write strobe signal ??)
+| 11 || PC5 (write strobe signal)
 |-
-| 12 || PC7 (always at 1 logic, starting as soon as system starts, even before LCD is turned on)
+| 12 || PC7 (rd strobe signal)
 |-
 | 13 || NC (not connected)
 |-
@@ -99,7 +99,7 @@ The backside of the board is glued to LCD. Seems the board has 2 layers.
 |-
 | 35 || NC
 |-
-| 36 || PC6 (always at 1 logic, starting as soon as system starts, even before LCD is turned on)
+| 36 || PC6 (display reset signal)
 |-
 | 37 || GND
 |-
