@@ -206,6 +206,15 @@ U5, marked as ATMLH152 16B, is Two-wire Serial EEPROM of 2kbytes.
 
 This integrated circuit may be responsible to control the USB charger. The microcontroller pin 17 / PA3 controls a line of this integrated circuit to enable/disable the USB charger.
 
+== Light sensor ==
+
+On some boards seems that is populated a light sensor with label D7 and it is on the board back side (LCD side).
+
+There are 2 pins connected to the microcontroller, maybe one is for excitation of the light sensor and other to measure the voltage at the light sensor terminals.
+
+Microcontroller pin 15: measure sensor voltage.
+Pin 19: excitation.
+
 = USB =
 
 Although the USB pins are connected to the board (unknown connections to the board), the USB pins of the GDF32F103RET6 are both connected to GND.<br>
