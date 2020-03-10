@@ -2,7 +2,7 @@ __TOC__
 
 Bafang 850C LCD is a color LCD that is manufactured by http://aptdevelop.com/.
 
-Our OpenSource firmware repository: https://github.com/OpenSource-EBike-firmware/Color_LCD/tree/master/Bafang_LCD_850C/Bafang_LCD_850C_firmware
+Our OpenSource firmware repository: https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/wiki
 
 = How to open the LCD =
 
@@ -224,7 +224,7 @@ Maybe the USB pins connected to board are needed for start charging of USB devic
 
 = Bootloader =
 
-Seems that original firmware includes a bootloader, because there is a Windows software provided by the manufacture that flash new firmware by the UART pins/wires that goes to the motor controller. The firmware file that is used to flash seems to be encrypted.
+Seems that original firmware includes a bootloader, because there is a Windows software provided by the manufacture that flash new firmware by the UART pins/wires that goes to the motor controller.
 
 = Flash and debug =
 
