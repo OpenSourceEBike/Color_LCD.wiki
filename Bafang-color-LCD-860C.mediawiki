@@ -1,0 +1,61 @@
+__TOC__
+
+Bafang 860C LCD is a color LCD that is manufactured by http://aptdevelop.com/.
+
+This display seems very similar to 850C one but has one extra button (M button) and seems the display has better light for reading on the outdoors. It also has a light sensor but the most recent versions of 850C also has the same light sensor.
+
+Our OpenSource firmware repository: https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/wiki
+
+= Board =
+
+Seems there is no way to open this display without damage it mostly. I had to saw it to get access to the board and in the process I damaged a bit the board and the external EEPROM IC.
+
+The board has components on both sides. What seems to be the JTAG SWD pins on the board, are on the side on the display, meaning it is not possible to make a hole on the enclosure to access the JTAG SWD pins, because they are on the bottom side of the board.
+
+== Pictures of the board ==
+
+Top side of the board (in direction to rear side enclosure of the display):<br>
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_color_LCD_860C/Bafang_860C_display-board_PCB_01.jpg]]
+
+Bottom side of the board (in direction to the screen):<br>
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_color_LCD_860C/Bafang_860C_display-board_PCB_02.jpg]]
+
+Showing the cable that connects to the screen:<br>
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_color_LCD_860C/Bafang_860C_display-board_PCB_03.jpg]]
+
+Showing the cables that connect to buttons and motor controller connector. There are also four spring needles from the USB module that make contact with the board:<br>
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_color_LCD_860C/Bafang_860C_display-board_PCB_04.jpg]]
+
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_color_LCD_860C/Bafang_860C_display-board_PCB_05.jpg]]
+
+= Wiring =
+
+== Cable to motor controller ==
+
+The wire colors and connections on the board are the same as on 850C.
+
+{|
+| '''Bafang 860C wires''' || ''' motor controller wire function'''
+|-
+| brown wire || (P+) battery voltage
+|-
+| orange wire || Vin
+|-
+| black wire || GND ground
+|-
+| green wire || UART TX motor controller
+|-
+| white wire || UART RX motor controller
+|}
+
+= Bootloader =
+
+Bootloader seems to be the same as 860C.
+
+= Various =
+
+* the microcontroller is just the same as on 850C
+* the display driver is the ST7796S
+* the pin to enable the system power is different from 850C and it is instead on pin 44 (PA11)
+* the pin for M button is the pin 10 (PC02)
+* the EEPROM IC is different from 850C as it is instead the HT24LC04
