@@ -1,6 +1,6 @@
 __TOC__
 
-Bafang 860C LCD is a color LCD that is manufactured by http://aptdevelop.com/.
+Ebike 860C color display is manufactured by http://aptdevelop.com/.
 
 This display seems very similar to 850C one but has one extra button (M button) and seems the display has better light for reading on the outdoors. It also has a light sensor but the most recent versions of 850C also has the same light sensor.
 
