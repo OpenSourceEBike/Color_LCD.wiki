@@ -48,6 +48,13 @@ The wire colors and connections on the board are the same as on 850C.
 | white wire || UART RX motor controller
 |}
 
+== Connector to motor controller ==
+
+The connector on the display is the HIGO MINI B female, that you can find on Ebay or Aliexpress, as also on other many online shops.
+
+Note that "PL" label on the following image is the same as "Vin":
+[[https://github.com/OpenSource-EBike-firmware/Color_LCD/raw/master/Bafang_color_LCD_860C/850C_860C_connector.jpg]]
+
 = Bootloader =
 
 Bootloader seems to be the same as 860C.
